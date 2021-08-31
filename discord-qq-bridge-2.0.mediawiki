@@ -15,6 +15,11 @@ Before installing discord-qq-bridge, please make sure you installed:
 
 * [https://nodejs.org/ Node.js] 12.0.0 or higher (suggest using 14.0.0 or higher)
 
+Also, make sure you prepared:
+
+* A [https://discord.com/developers/applications Discord application] with a bot user created.
+* A Tencent QQ account for the bot.
+
 == Installation ==
 * [https://github.com/rabbitkiller-dev/discord-qq-bridge/releases Download] and unzip all files into a folder.
 * 
