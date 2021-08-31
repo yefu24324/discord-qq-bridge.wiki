@@ -1,0 +1,24 @@
+: Latest stable 1.5 version: 2021-04-24 1.5.2
+: '''Note:''' The REL1_5 branch, with the version 1.5.2, will reach its end-of-life on 2021-09-11.
+
+The '''discord-qq-bridge''' Provides a connection bridge for:
+
+* Discord
+* Tencent QQ
+
+__TOC__
+
+== Prerequisites ==
+Before installing discord-qq-bridge, please make sure you installed:
+
+* [https://nodejs.org/ Node.js] 12.0.0 or higher (suggest using 14.0.0 or higher)
+
+== Installation ==
+* [https://github.com/rabbitkiller-dev/discord-qq-bridge/releases Download] and unzip all files into a folder.
+* 
+
+== Configuration ==
+
+== For developers ==
+
+== See also ==
