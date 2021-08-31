@@ -1,3 +1,5 @@
+__TOC__
+
 == Versions and their end-of-life ==
 {|
 ! Version !! Status !! Release !! End-of-life
