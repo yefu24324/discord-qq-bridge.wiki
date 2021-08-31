@@ -30,3 +30,4 @@ Also, make sure you prepared or created:
 == For developers ==
 
 == See also ==
+* [[Version_lifecycle|Version lifecycle]]
