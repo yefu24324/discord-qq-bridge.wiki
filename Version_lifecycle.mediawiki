@@ -20,5 +20,10 @@ __TOC__
 |}
 
 == Release policy ==
+The format is <code>(to be decided).major.point</code>
+
+* Every '''point release''' will include any bug fixes. No new features will be back-ported to point releases in general.
+* A '''major release''' will be made when major changes been made.
+* A '''(to be decided) release will be made when breaking changes or reconstruction been made.
 
 == See also ==
