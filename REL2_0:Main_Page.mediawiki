@@ -1,5 +1,3 @@
-: This page is about discord-qq-bridge version 2.0. For version 3.0, please see [[REL3_0:Main_Page]].
-: '''Note:''' version 2.0 does not support Kaiheila.
 : Latest stable 2.0 version: 2021-08-28 2.0.5
 
 The '''discord-qq-bridge''' Provides a connection bridge for:
