@@ -1,6 +1,6 @@
 : Latest stable 2.0 version: 2021-08-28 2.0.5
 
-'''discord-qq-bridge 2.0''' is the current release of discord-qq-bridge. The 2.0.0 stable release came out in May 4, 2021. Checkout the REL2_0 branch in GitHub to follow this release.
+'''discord-qq-bridge 2.0''' is the current release of discord-qq-bridge. The 2.0.0 stable release came out in May 4, 2021. Checkout the REL2_0 branch in GitHub to follow this release. <!-- The REL2_0 branch, with the version 2.0.5, will reach its end-of-life on 2022-05-04. -->
 
 == Description ==
 The '''discord-qq-bridge''' Provides a connection bridge for:
