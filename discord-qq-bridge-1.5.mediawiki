@@ -1,6 +1,9 @@
 : Latest stable 1.5 version: 2021-04-24 1.5.2
 : '''Note:''' The REL1_5 branch, with the version 1.5.2, will reach its end-of-life on 2021-09-11.
 
+'''discord-qq-bridge 1.5''' is a legacy release of discord-qq-bridge. The 1.5.0 stable release came out in April 11, 2021. Checkout the REL1_5 branch in GitHub to follow this release.
+
+== Description ==
 The '''discord-qq-bridge''' Provides a connection bridge for:
 
 * Discord
