@@ -1,4 +1,3 @@
-= Main Page =
 The '''discord-qq-bridge''':
 
 * Provides a connection bridge 
