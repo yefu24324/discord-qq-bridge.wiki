@@ -1,6 +1,9 @@
-: '''Note:''' version 3.0 is still under development. The current stable version is [https://github.com/rabbitkiller-dev/discord-qq-bridge/releases/tag/2.0.5 2.0.5].
+: '''Note:''' Version 3.0 is still under development. The current stable version is [https://github.com/rabbitkiller-dev/discord-qq-bridge/releases/tag/2.0.5 2.0.5].
 : For version 2.0, please see [[discord-qq-bridge 2.0]].
 
+'''discord-qq-bridge 3.0''' is a future release of discord-qq-bridge. The 1.37.0 stable release is expected to come out sometime in late September 2021. <!-- The 3.0.0 stable release came out in September x, 2021. Checkout the REL3_0 branch in GitHub to follow this release. -->
+
+== Description ==
 The '''discord-qq-bridge''' Provides a connection bridge for:
 
 * Discord
