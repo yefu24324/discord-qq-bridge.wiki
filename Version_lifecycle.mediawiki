@@ -1,0 +1,22 @@
+== Versions and their end-of-life ==
+{|
+! Version !! Status !! Release !! End-of-life
+|-
+| ''3.0.x (LTS)'' || ''future long-term support version'' || ''2021-09'' || ''2022-09''
+|-
+| '''''2.0.x (LTS)''''' || '''''current long-term support version''''' || '''''2021-05-04''''' || '''''2022-05-04'''''
+|-
+| '''1.5.x''' || '''legacy version''' || '''2021-04-11''' || '''2021-09-11'''
+|-
+| 1.4.x || obsolete version || 2020-12-20 || 2021-05-20
+|-
+| 1.3.x || obsolete version || 2020-12-02 || 2021-05-02
+|-
+| 1.2.x || obsolete version || 2020-11-29 || 2021-04-29
+|-
+| 1.1.x || obsolete version || 2020-11-26 || 2021-04-26
+|}
+
+== Release policy ==
+
+== See also ==
