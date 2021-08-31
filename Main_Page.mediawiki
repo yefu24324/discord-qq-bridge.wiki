@@ -1,6 +1,8 @@
-The '''discord-qq-bridge''':
+The '''discord-qq-bridge''' Provides a connection bridge for
 
-* Provides a connection bridge 
+* Discord
+* Tencent QQ
+* Kaiheila
 
 __TOC__
 
