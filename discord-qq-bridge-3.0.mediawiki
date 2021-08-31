@@ -1,5 +1,5 @@
 : '''Note:''' version 3.0 is still under development. The current stable version is [https://github.com/rabbitkiller-dev/discord-qq-bridge/releases/tag/2.0.5 2.0.5].
-: For version 2.0, please see [[REL2_0:Main_Page]].
+: For version 2.0, please see [[discord-qq-bridge 2.0]].
 
 The '''discord-qq-bridge''' Provides a connection bridge for:
 
