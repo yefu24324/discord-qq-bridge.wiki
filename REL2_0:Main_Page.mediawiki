@@ -1,4 +1,4 @@
-The '''discord-qq-bridge''' Provides a connection bridge for
+The '''discord-qq-bridge''' Provides a connection bridge for:
 
 * Discord
 * Tencent QQ
@@ -9,6 +9,7 @@ __TOC__
 == Prerequisites ==
 
 == Installation ==
+[[|Download]]
 
 == Configuration ==
 
